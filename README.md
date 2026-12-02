@@ -7,7 +7,7 @@
 Trabalho no atendimento de um provedor de internet e não consigo ver um processo lento sem pensar num jeito mais simples e mais interativo.
 
 - Não sou programador de formação. Eu acho o caminho mais curto, desenho a solução e construo com o **Claude**.
-- A ideia é minha; a IA é a ferramenta. Leio, testo e reviso tudo até saber explicar o que fiz.
+- Tenho boas ideias e uso a IA para transforma-las em realidade;. Leio, testo e reviso tudo até saber explicar o que fiz e como funciona
 - Portfólio: **[stewartzz.github.io](https://stewartzz.github.io)**
 
 ---
