@@ -17,11 +17,11 @@ Trabalho no atendimento de um provedor de internet e não consigo ver um process
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://stewartzz.github.io/#projetos"><img src="https://stewartzz.github.io/img/sgpilot-capa.png" alt="SGPilot"></a>
-      <h4>SGPilot</h4>
+      <a href="https://stewartzz.github.io/sgpilot-site/"><img src="https://stewartzz.github.io/img/sgpilot-capa.png" alt="SGPilot"></a>
+      <h4><a href="https://stewartzz.github.io/sgpilot-site/">SGPilot</a></h4>
       Extensão do Chrome que liga o chat (Papervines) ao sistema de gestão (SGP) do provedor. Ocorrência em 1 clique, calculadora de proporcional, consulta de PON, Pix no chat, transcrição de áudio e o Mini SGP.
       <br><br>
-      <sub>Em uso diário · v7.13 · código privado</sub>
+      <sub><a href="https://stewartzz.github.io/sgpilot-site/">Conhecer o SGPilot ↗</a> · em uso diário · v7.14 · código privado</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://zenix-portal.pages.dev/"><img src="https://stewartzz.github.io/img/zenix-portal.png" alt="Zenix Portal"></a>
