@@ -31,6 +31,22 @@ Trabalho no atendimento de um provedor de internet e não consigo ver um process
       <sub><a href="https://zenix-portal.pages.dev/">Abrir o portal ↗</a></sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://stewartzz.github.io/xadrez-clawd/"><img src="https://stewartzz.github.io/img/xadrez-clawd.png" alt="Xadrez com o Clawd"></a>
+      <h4><a href="https://stewartzz.github.io/xadrez-clawd/">Xadrez com o Clawd</a></h4>
+      Xadrez pra aprender do zero até o nível de clube, com o Clawd de tutor: avisa antes da capivarada, analisa cada partida em português, 21 bots com Elo, puzzles, 43 aulas e modo online com os amigos.
+      <br><br>
+      <sub><a href="https://stewartzz.github.io/xadrez-clawd/">Jogar agora ↗</a> · <a href="https://github.com/stewartzz/xadrez-clawd">código</a> · PC e Android</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://stewartzz.github.io/mesa-de-jogos/"><img src="https://stewartzz.github.io/img/mesa-de-jogos.png" alt="Mesa de Jogos"></a>
+      <h4><a href="https://stewartzz.github.io/mesa-de-jogos/">Mesa de Jogos</a></h4>
+      Jogos de mesa em 3D no navegador pra jogar com os amigos: Banco Imobiliário, Uno, Poker, Dama, Xadrez, Batalha Naval e Palavras. Sem cadastro, com bots e também como app Android.
+      <br><br>
+      <sub><a href="https://stewartzz.github.io/mesa-de-jogos/">Jogar agora ↗</a> · <a href="https://github.com/stewartzz/mesa-de-jogos">código</a> · PC e Android</sub>
+    </td>
+  </tr>
 </table>
 
 ### Como eu trabalho
